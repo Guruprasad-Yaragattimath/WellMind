@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <!-- 🎨 Primary Theme Colors -->
+    <color name="colorPrimary">#A1C4FD</color> <!-- Light Blue -->
+    <color name="colorPrimaryDark">#C2E9FB</color> <!-- Sky Tint -->
+    <color name="colorAccent">#5A6FF0</color> <!-- Lavender Accent -->
+    <color name="colorBackground">#F5F7FA</color> <!-- Soft White BG -->
+
+    <!-- 🩵 Toolbar Gradient -->
+    <color name="toolbarStart">#A1C4FD</color> <!-- Light Blue -->
+    <color name="toolbarEnd">#C2E9FB</color> <!-- Sky Tint -->
+
+    <!-- 💙 Buttons -->
+    <color name="buttonNormal">#A1C4FD</color> <!-- Soft Blue -->
+    <color name="buttonPressed">#7BB0FF</color> <!-- Slightly Darker -->
+    <color name="buttonText">#FFFFFF</color>
+
+    <!-- 🧘‍♂️ Text Colors -->
+    <color name="colorTextPrimary">#212121</color> <!-- Dark Gray -->
+    <color name="colorTextSecondary">#5F6368</color> <!-- Muted Gray -->
+    <color name="hintText">#9E9E9E</color> <!-- Light Hint -->
+
+    <!-- ☁️ Cards & Surfaces -->
+    <color name="cardBackground">#FFFFFF</color>
+    <color name="divider">#E0E0E0</color>
+
+    <!-- 🌈 Status / Navigation Bar -->
+    <color name="statusBarColor">#90A4F4</color>
+    <color name="navigationBarColor">#E3F2FD</color>
+</resources>

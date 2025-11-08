@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "568239969635",
+    "project_id": "wellmind-195e3",
+    "storage_bucket": "wellmind-195e3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:568239969635:android:06962446641348c0f06f56",
+        "android_client_info": {
+          "package_name": "com.guru.wellmind"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "568239969635-u828g5al4n32g1lj1qfl34cf50jit27p.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.guru.wellmind",
+            "certificate_hash": "44dea7377d97dc69fdd43ef190cef07fbc4aea25"
+          }
+        },
+        {
+          "client_id": "568239969635-qti80p8krp5ektjedrl90lc4l48j9rho.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBFCqNmel9MOWq0gHqGxPBJgSB5FBp3GFw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "568239969635-qti80p8krp5ektjedrl90lc4l48j9rho.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

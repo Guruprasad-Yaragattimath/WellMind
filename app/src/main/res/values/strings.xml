@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">Wellmind</string>
+    <string name="mood_tracker">Mood Tracker</string>
+    <string name="view_trends">View Trends</string>
+    <string name="wellmind">WellMind</string>
+    <string name="your_ai_wellness_partner">Your AI Wellness Partner</string>
+    <string name="mood">mood</string>
+    <string name="monitor_your_emotional_wellness">Monitor your emotional Wellness</string>
+    <string name="ai">ai</string>
+    <string name="ai_assistant">AI Assistant</string>
+    <string name="get_instant_guidance_and_support">Get instant guidance and support</string>
+    <string name="chat_now">Chat now</string>
+    <string name="video">video</string>
+    <string name="video_calls">Video Calls</string>
+    <string name="premium_feature">Premium feature</string>
+    <string name="upgrade_to_premium">Upgrade to premium</string>
+    <string name="appointments">appointments</string>
+    <string name="Appointments">Appointments</string>
+    <string name="schedule_with_specialists">Schedule with specialists</string>
+    <string name="book_now">Book Now</string>
+    <string name="app_logo">App Logo</string>
+    <string name="or">or</string>
+    <string name="login">Login</string>
+    <string name="password">Password</string>
+    <string name="email">Email</string>
+    <string name="don_t_have_an_account_sign_up">Don’t have an account? Sign up</string>
+</resources>

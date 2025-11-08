@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="CircleImage" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <!-- 🌟 Modern Toolbar Title Style -->
+    <style name="ToolbarTitleStyle">
+        <!-- Font -->
+        <item name="android:fontFamily">@font/poppins_semifold</item>
+
+        <!-- Text appearance -->
+        <item name="android:textSize">20sp</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:letterSpacing">0.08</item>
+
+        <!-- Color with soft contrast against gradient -->
+        <item name="android:textColor">#F0F8FF</item> <!-- Light pastel white-blue -->
+
+        <!-- Optional: all caps disabled for friendlier tone -->
+        <item name="android:textAllCaps">false</item>
+    </style>
+</resources>
